@@ -1,23 +1,29 @@
 ---
-updatedDate: 2026-11-01
+updatedDate: 2026-12-01
 ---
 
-*Updated monthly. This is what I'm focused on in November 2026.*
+*Updated monthly. This is what I'm focused on in December 2026.*
 
 ## Day Job
 
-I've moved on to the bug-athon. Alongside it I'm leading a major bit of work on [RBAC](https://en.wikipedia.org/wiki/Role-based_access_control) (role-based access control, what you can do depends on your role) and [GBAC](https://en.wikipedia.org/wiki/Graph-based_access_control) (graph-based access control, what you can do depends on how you're connected in the graph). I'm doing it with a few other engineers but leading the effort. I'm finding it exciting.
+Still leading the RBAC and GBAC work, but it's December and on the 10th I'm off until the 4th of January. I love my job, but after the last six months I need a wee break. It has been a long slog.
 
-I've put a bit of time into my workflow for this so I can stay in the terminal. I still answer questions from colleagues and give good updates every so often on where we are with the work, but it's all done inside the terminal and [Herdr](https://herdr.dev/). It's really sped my development time up.
+The Christmas dinner brought a surprise: I won two awards. It was so unexpected that the moment itself is a bit of a blur, and it was only afterwards I properly took in what they were for. The Force Multiplier, for making the people around you better, and The Morale Officer, for keeping the place human and funny on the bad days. It's a weird one. I can speak in front of 400 people no bother, but with stuff like this I just want the ground to swallow me up. I don't have much time for awards and stuff, but if that's what my colleagues see, I'll quietly take it.
 
-The office is still annoying me, but what can I do about it? Just get on with it.
-
-[Thrawn](https://github.com/swmcc/agentic-development/tree/thrawn-archive/thrawn) is still being measured, but I'm stopping that this week. More on why below.
+The terminal and [Herdr](https://herdr.dev/) workflow is still going strong, and I've built a few Herdr plugins that I'll be talking about more over the Christmas break.
 
 ## After Hours
 
-The house is 99% there, well, apart from next year's front room thing. The last carpet was set to go down at the end of October, but I woke up on the day and didn't fancy having a stranger in the house on my day off. It'll get done at the end of this month. I've just had enough of running about after people. It has been a long year coming.
+The talks happened. [NIDC 2026](https://nidevconf.com/) was well received, and the thinking behind it lives in the essays: [Your Architecture Is the Bottleneck](/writing/your-architecture-is-the-bottleneck), [Execution Stopped Being the Bottleneck](/writing/execution-stopped-being-the-bottleneck) and [The Trial I Promised](/writing/the-trial-i-promised-seven-weeks-in). The Stripe Belfast talk has [its own set of notes](/notes/stripe-mcp-from-401-to-tools-call). I enjoyed doing them both, it was nice to scratch that itch again. [Thrawn](https://github.com/swmcc/agentic-development/tree/thrawn-archive/thrawn) has been retired, and [the write-up of why](/writing/the-platform-ate-my-roadmap) says it better than I could here.
 
-Most of my spare time is going on prepping two talks: [Integrate with Stripe via MCP](/notes/stripe-mcp-from-401-to-tools-call) at the [Stripe Belfast launch](https://www.stripecommunity.com/public/clubs/belfast/events/belfast-stripe-community-launch-event-gbx3b7m7bo) on the 12th, and my talk at [NIDC 2026](https://nidevconf.com/) on the 21st. It's taking up a fair bit of my time, which is why Thrawn's measuring has to stop.
+The carpet arrived, but IKEA have let me down on delivering the office furniture. I just want it done. There's still a lot of hanging pictures up to be done too, but I really enjoy my house now.
 
-There's [Sightline](https://github.com/swmcc/herdr-sightline) and various other things on the go, but they're small fry at the moment.
+Christmas plans: off from the 10th, and on the 14th my sister and my two wee nephews are coming over for a week, so I'm going to spend it all with the two wee ones and make it nice.
+
+I'll be heading to the Christmas market soon with my mum, my brother and his wife. We always go to the fudge stall and get some fudge, because the oul man loved it. It's bittersweet going, I was never that big a fan of the market and he loved it. Here he is before covid fucked everything up, the night we stayed out till closing time. At Christmas time I really miss him.
+
+<a href="https://www.the-mcculloughs.org/p/sjshHA"><img src="https://www.the-mcculloughs.org/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NjMyNiwicHVyIjoiYmxvYl9pZCJ9fQ==--5120f8db976ce2414c27a7cd1506818e114c4249/B5A333C7-3BE2-4B28-B3A5-34F12532FCBC.jpeg" alt="The oul man at the Christmas market" width="320" loading="lazy" /></a>
+
+Along the way I'll be taking my mum out for our annual Christmas dinner. It'll be 29 years this year I've done it. Still not sure where to go though.
+
+Merry Christmas and a happy new year to everyone.
