@@ -100,6 +100,16 @@ const projects = [
     icon: '/projects/thoughts.svg'
   },
   {
+    name: 'herdr Plugins',
+    url: 'https://herdr.dev/tui/plugins/',
+    github: 'https://github.com/swmcc?tab=repositories&q=herdr',
+    articleUrl: '/projects/herdr-plugins',
+    description: 'Five plugins for the herdr terminal, all built around one idea: show me what I would otherwise have to go and look for. herdr-graph draws every agent as a live graph and answers who needs me. Sightline catches errors in the dev server pane and hands them to the agent that caused them. herdr-spaces, herdr-todo and herdr-calendar put my Spaces, to-dos and meetings a keypress away.',
+    tags: ['Go', 'Shell', 'herdr', 'Terminal', 'Agentic Development'],
+    status: 'Active',
+    icon: '/projects/herdr-plugins.svg'
+  },
+  {
     name: 'Thrawn',
     github: 'https://github.com/swmcc/agentic-development/tree/thrawn-archive/thrawn',
     articleUrl: '/projects/building-thrawn',
@@ -160,7 +170,9 @@ const projects = [
       <ul class="entry-grid" id="listing-grid">
         {projects
           .map((project) => ({ ...project, ...datesFor(project.articleUrl) }))
-          .sort((a, b) => (b.activity?.valueOf() ?? 0) - (a.activity?.valueOf() ?? 0))
+          .sort((a, b) =>
+            Number(a.status === 'Archived') - Number(b.status === 'Archived') ||
+            (b.activity?.valueOf() ?? 0) - (a.activity?.valueOf() ?? 0))
           .map((project, i) => (
           <EntryCard
             href={project.articleUrl}

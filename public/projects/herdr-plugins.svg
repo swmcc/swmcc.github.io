@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Terminal window with a small agent graph inside -->
+  <rect x="6" y="10" width="52" height="44" rx="5" stroke="currentColor" stroke-width="3"/>
+  <path d="M6 20h52" stroke="currentColor" stroke-width="2" opacity="0.6"/>
+  <circle cx="12" cy="15" r="1.5" fill="currentColor" opacity="0.6"/>
+  <circle cx="17" cy="15" r="1.5" fill="currentColor" opacity="0.6"/>
+  <!-- Graph: a hub and three agents -->
+  <path d="M32 37L19 30M32 37L45 30M32 37v11" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="32" cy="37" r="5" stroke="currentColor" stroke-width="2.5"/>
+  <circle cx="19" cy="30" r="3" fill="currentColor"/>
+  <circle cx="45" cy="30" r="3" fill="currentColor"/>
+  <circle cx="32" cy="48" r="3" stroke="currentColor" stroke-width="2"/>
+</svg>
