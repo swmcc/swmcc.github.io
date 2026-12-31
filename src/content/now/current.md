@@ -1,29 +1,29 @@
 ---
-updatedDate: 2026-12-01
+updatedDate: 2027-01-01
 ---
 
-*Updated monthly. This is what I'm focused on in December 2026.*
+*Updated monthly. This is what I'm focused on in January 2027.*
 
 ## Day Job
 
-Still leading the RBAC and GBAC work, but it's December and on the 10th I'm off until the 4th of January. I love my job, but after the last six months I need a wee break. It has been a long slog.
+I'm back on the 4th after a very long break, and it was really needed. You forget how much a proper rest away from the laptop screen refreshes you, and how much better you are at the job for it in the long run. I didn't open the laptop until around the 27th or 28th, and my GitHub contributions graph is a flat line from the 10th to prove it.
 
-The Christmas dinner brought a surprise: I won two awards. It was so unexpected that the moment itself is a bit of a blur, and it was only afterwards I properly took in what they were for. The Force Multiplier, for making the people around you better, and The Morale Officer, for keeping the place human and funny on the bad days. It's a weird one. I can speak in front of 400 people no bother, but with stuff like this I just want the ground to swallow me up. I don't have much time for awards and stuff, but if that's what my colleagues see, I'll quietly take it.
+Starting back on the RBAC and GBAC work, but it'll be finishing soon. I honestly don't know where we are with it, but that's Monday's problem. Either way it needs finished. There are other parts of the job I want to get into as well. I wouldn't say I've ignored them, but this one huge piece of work has had all my attention for months, and now they need to be front and centre again so I can move on.
 
-The terminal and [Herdr](https://herdr.dev/) workflow is still going strong, and I've built a few Herdr plugins that I'll be talking about more over the Christmas break.
+Not dreading anything really. It's kind of good to get back into the routine, even if I can't be arsed with the dark mornings. The stretch in the evenings will be along soon enough, as always. Getting back into the office will be a slog. My colleagues make it worth it, but I'm just not a fan of that office. I know I need to get over it. I just can't seem to be an adult about it.
 
 ## After Hours
 
-The talks happened. [NIDC 2026](https://nidevconf.com/) was well received, and the thinking behind it lives in the essays: [Your Architecture Is the Bottleneck](/writing/your-architecture-is-the-bottleneck), [Execution Stopped Being the Bottleneck](/writing/execution-stopped-being-the-bottleneck) and [The Trial I Promised](/writing/the-trial-i-promised-seven-weeks-in). The Stripe Belfast talk has [its own set of notes](/notes/stripe-mcp-from-401-to-tools-call). I enjoyed doing them both, it was nice to scratch that itch again. [Thrawn](https://github.com/swmcc/agentic-development/tree/thrawn-archive/thrawn) has been retired, and [the write-up of why](/writing/the-platform-ate-my-roadmap) says it better than I could here.
+My sister and the two wee ones came over and it was a great week. She wasn't her usual ogre self, which was a Christmas miracle in its own right. The kids were amazing. A nine year old and a two year old are such fun this time of year.
 
-The carpet arrived, but IKEA have let me down on delivering the office furniture. I just want it done. There's still a lot of hanging pictures up to be done too, but I really enjoy my house now.
+We got to the Christmas market and it was such a disappointment. It's just turned into a drinking and eating den now, and it was in no way fun for us. I took my mum to the Culloden for our Christmas dinner, which was lovely. Twenty nine years now, just me and my mum. Then she fucked off to England to be with the English ones over the holidays.
 
-Christmas plans: off from the 10th, and on the 14th my sister and my two wee nephews are coming over for a week, so I'm going to spend it all with the two wee ones and make it nice.
+Christmas Day was the morning with friends, then the afternoon and evening with my brother and his wife, which was nice. On Boxing Day John came down to mine and we watched the Oasis documentary and talked shite. On the Sunday we went to a comedy gig at the Odyssey, or the SSE Arena, or whatever they're calling it now.
 
-I'll be heading to the Christmas market soon with my mum, my brother and his wife. We always go to the fudge stall and get some fudge, because the oul man loved it. It's bittersweet going, I was never that big a fan of the market and he loved it. Here he is before covid fucked everything up, the night we stayed out till closing time. At Christmas time I really miss him.
+The IKEA stuff came eventually, after a few fuck ups, and the home office (the old spare bedroom) is now carpeted with nice furniture in it. It'll be a far nicer place to work than the bare floor and the shite that was in it before.
 
-<a href="https://www.the-mcculloughs.org/p/sjshHA"><img src="https://www.the-mcculloughs.org/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NjMyNiwicHVyIjoiYmxvYl9pZCJ9fQ==--5120f8db976ce2414c27a7cd1506818e114c4249/B5A333C7-3BE2-4B28-B3A5-34F12532FCBC.jpeg" alt="The oul man at the Christmas market" width="320" loading="lazy" /></a>
+Last year was spent with a load of strangers in my house, and there's only one room left to do. It's a floor to ceiling job: everything replastered, a fireplace out and the rest. I'm in no hurry, but it does need done. It needs cleared first, so this month I'll probably hire a skip, empty as much into it as I can and leave it a blank room for when I'm ready for the work to start. I've a fairly detailed plan for the front garden too, but it's a lot of work, and being useless at paving and the like means that's also down to others. I'll think more about it when the evenings get lighter.
 
-Along the way I'll be taking my mum out for our annual Christmas dinner. It'll be 29 years this year I've done it. Still not sure where to go though.
+I haven't thought much about the [Herdr](https://herdr.dev/) plugins lately and I'm just taking things as they come. There might be a few speaking engagements this year, and I'll follow those up this month. December really was a reset.
 
-Merry Christmas and a happy new year to everyone.
+I'm a bit anxious about 2027 and where it'll take my career, but it's like turkeys voting for Christmas at this point, so I'll take whatever comes my way. Still, 2027 is starting and I'm excited to see what happens.
